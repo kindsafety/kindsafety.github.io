@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kindsafety.github.io/enginekx/sitemap.xml
